@@ -20,7 +20,7 @@ tags:
   ]
 keywords: [nairobieats]
 slug: ""
-featured: true
+# featured: true
 ---
 
 Connect Coffee Museum is Connect Coffee’s interactive establishment located in Karen. A beautiful immersive space that takes you on a historical (and caffeinated) journey through the history of coffee, from bean to cup. As you walk in from the parking lot to the cafe you’ll pass a beautifully manicured coffee farm with a roastery right next to it - assuring you of that farm to table feel - coffee edition.
