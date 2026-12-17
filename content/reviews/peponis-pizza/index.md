@@ -58,4 +58,4 @@ Halal: ❌
 
 ### Menu
 
-{{<remote-image-gallery key="">}}
+{{<remote-image-gallery key="peponis-pizza-menu">}}
