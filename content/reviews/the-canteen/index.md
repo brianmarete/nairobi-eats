@@ -22,7 +22,7 @@ tags:
   ]
 keywords: [nairobieats]
 slug: ""
-featured: true
+# featured: true
 ---
 
 The Canteen is a wonderful cafe that’s so aptly named. For those who can remember, the canteen during our school days was a place everyone would come to at any point of the day to get snacks, supplies etc… This Canteen, located in Lavington, is also a place of congregation but not to just pick and go, more so to sit, chat for a while, relax… and then go having had your cup filled with good food and good company.
